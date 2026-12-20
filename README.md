@@ -1,16 +1,34 @@
-## Hi there 👋
+# Howdy, I'm AmandaCobra 🎯
 
-<!--
-**AmandaCobra/AmandaCobra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · conversational Lithuanian
 
-Here are some ideas to get you started:
+**Toolbox:** `C` · `TypeScript, React & Node.js` · `Swift & iOS` · `C++` · `Lua` · `SQL` · `R`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I'm into
+
+- distributed systems
+- web performance
+
+### Quick intro
+
+- 🔭 Currently building a browser extension
+- 📍 Based in Auckland
+- 🌱 Learning Korean and Portuguese
+- 💬 Ask me about Linux
+
+### Beyond code
+
+- Enjoys bug bounties
+- Weekends are for side projects and long walks
+
+### These days
+
+- 📚 Learning Kotlin and TypeScript
+- 📍 Around Auckland
+- 🧪 Exploring developer tooling
+
+### Languages
+
+- Speaks Romanian & Dutch
+
+_Always happy to talk shop._
